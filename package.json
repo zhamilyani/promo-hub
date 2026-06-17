@@ -1,0 +1,13 @@
+{
+  "name": "promo-hub",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Хаб-развилка для единого QR промоутера: Etemia / nolabel",
+  "scripts": {
+    "start": "node server.js",
+    "qr": "node scripts/gen-qr.mjs"
+  },
+  "devDependencies": {
+    "qrcode": "^1.5.4"
+  }
+}
